@@ -1,0 +1,308 @@
+
+.admin-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f6fa;
+}
+
+.admin-sidebar {
+  width: 240px;
+  background: #1e293b;
+  color: white;
+  padding: 25px 20px;
+}
+
+.admin-sidebar h2 {
+  margin-bottom: 40px;
+}
+
+.admin-menu-item {
+  padding: 13px 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #cbd5e1;
+}
+
+.admin-menu-item.active {
+  background: #334155;
+  color: white;
+}
+
+.admin-main {
+  flex: 1;
+}
+
+.admin-header {
+  background: white;
+  padding: 22px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.admin-header h1 {
+  font-size: 24px;
+}
+
+.admin-content {
+  padding: 30px;
+}
+
+.admin-content h2 {
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+.admin-content p {
+  color: #64748b;
+}
+
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.stat-card h3 {
+  color: #64748b;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.stat-card h2 {
+  color: #1e293b;
+  font-size: 30px;
+  margin: 0;
+}
+
+.stat-card:nth-child(1) h2 {
+  color: #2563eb;
+}
+
+.stat-card:nth-child(2) h2 {
+  color: #16a34a;
+}
+
+.stat-card:nth-child(3) h2 {
+  color: #dc2626;
+}
+
+
+.faq-section {
+  margin-top: 35px;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.faq-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.faq-section-header h2 {
+  margin: 0;
+}
+
+.faq-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.faq-table th,
+.faq-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.faq-table th {
+  background: #f8fafc;
+  color: #475569;
+  font-size: 14px;
+}
+
+.faq-table td {
+  color: #334155;
+  font-size: 14px;
+}
+
+.sync-status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.sync-status.synced {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.sync-status.failed {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.sync-status.pending {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.add-faq-btn,
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 8px 13px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.add-faq-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.edit-btn {
+  background: #dbeafe;
+  color: #1d4ed8;
+  margin-right: 8px;
+}
+
+.delete-btn {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.add-faq-btn:hover {
+  background: #1d4ed8;
+}
+
+.edit-btn:hover {
+  background: #bfdbfe;
+}
+
+.delete-btn:hover {
+  background: #fecaca;
+}
+
+
+.faq-form {
+  margin-top: 20px;
+  padding: 25px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-form h3 {
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+.faq-form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.faq-form input,
+.faq-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+}
+
+.faq-form input:focus,
+.faq-form textarea:focus {
+  border-color: #2563eb;
+}
+
+.faq-form textarea {
+  resize: vertical;
+}
+
+.faq-form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.cancel-btn {
+  background: #e2e8f0;
+  color: #334155;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cancel-btn:hover {
+  background: #cbd5e1;
+}
+
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.pagination button {
+  padding: 9px 18px;
+  border: 1px solid #cbd5e1;
+  background: white;
+  color: #334155;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+.pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pagination-info {
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 12px;
+}
